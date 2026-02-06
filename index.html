@@ -1,0 +1,511 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eaph Pet Care Services | Compassionate Veterinary Care</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+        <script src="https://unpkg.com/feather-icons"></script>
+        <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+        <style>
+            .pink-gradient {
+                background: linear-gradient(135deg, #f9a8d4 0%, #f472b6 100%);
+            }
+            .service-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .btn-pink {
+                background-color: #ec4899;
+                transition: all 0.3s ease;
+            }
+            .btn-pink:hover {
+                background-color: #db2777;
+                transform: translateY(-2px);
+            }
+        </style>
+    </head>
+    <body class="font-sans bg-gray-50">
+        <!-- Header -->
+        <header class="pink-gradient text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fa-solid fa-paw text-4xl mr-3"></i>
+                    <h1 class="text-3xl font-bold">Eaph Pet Care Services</h1>
+                </div>
+               <nav class="flex flex-wrap items-center justify-center gap-4 md:gap-6">
+    <a href="#services" class="text-white hover:text-pink-200 font-medium">Services</a>
+    <a href="#about" class="text-white hover:text-pink-200 font-medium">About Us</a>
+    <a href="#team" class="text-white hover:text-pink-200 font-medium">Our Team</a>
+    <a href="#contact" class="text-white hover:text-pink-200 font-medium">Contact</a>
+
+    <!-- Login Button -->
+    <a href="login.php"
+       class="ml-2 bg-white text-pink-600 px-5 py-2 rounded-full font-semibold shadow hover:bg-pink-100 transition flex items-center gap-2">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+</nav>
+
+            </div>
+        </div>
+    </header>
+
+        <!-- Hero Section -->
+        <section class="pink-gradient text-white py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Compassionate Care for Your Furry Friends</h2>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">Your trusted partner in pet health and wellness. We treat your pets like family.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#contact" class="btn-pink text-white px-8 py-3 rounded-full font-bold shadow-lg">Book Appointment</a>
+                    <a href="tel:+1234567890" class="bg-white text-pink-600 px-8 py-3 rounded-full font-bold shadow-lg flex items-center">
+                        <i data-feather="phone" class="mr-2"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-1.fna.fbcdn.net/v/t39.30808-6/624432067_122162859326715821_4478703340919473799_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGq0ul3Nixx_-nKTLLgduSAGtQLnJLnPOwa1Auckuc87L603UX2a8TQBNMCHWIE5nY2yourRHddBT7iU2Bp_oDe&_nc_ohc=bU2Np26au1EQ7kNvwH0UmRQ&_nc_oc=AdlJ8Hjc1Ec-n2aybB1sdlblluEK0DTytSvieZaKI8vTZrYcXQUCz1N6ES2NcYSvKaY&_nc_zt=23&_nc_ht=scontent.fmnl33-1.fna&_nc_gid=X69vvHa7HI5pmS_Hsl7qsw&oh=00_AftMB6GqpB06j4_2EnVhKgOc18J_DRtcH7eYU15cuZgRzw&oe=69879DD5" alt="Wellness Exams" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="activity" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Wellness Exams</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Comprehensive physical examinations to ensure your pet's optimal health.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-2.fna.fbcdn.net/v/t39.30808-6/625343061_122162790824715821_1552055862634610729_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFzVWZA4JvOtWK8LCPCF5EFs4Yi3c1WW7SzhiLdzVZbtBnUcGhu7ftCVwoGRI9hAv1Ad_9kuHH_GyOqcl5YCBwT&_nc_ohc=4leuMFOvclkQ7kNvwG-s-uF&_nc_oc=Adk91k7z-qp-ypieDOa9B3A90YfQXAaOm36Xg_Rk-M43lNA9U2e9n9oW1d37mPIdu_w&_nc_zt=23&_nc_ht=scontent.fmnl33-2.fna&_nc_gid=BKBd46Kwc_b4c7x7Hi9NTA&oh=00_AftS9HgiItB66TM-NdLesbYym5MMQIQO_2bxm0ZqikYruA&oe=69877917" alt="Vaccinations" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="shield" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Vaccinations</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Essential immunizations to protect your pet from preventable diseases.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-4.fna.fbcdn.net/v/t39.30808-6/624343584_122162765216715821_2347285207432656593_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHo4vv_xNKI__4IJKbw1PsXd4a54AgRN3B3hrngCBE3cLOawMTPqsHTEdNOowHOxjj9L1hvDn3pMBq7gfzRb5TE&_nc_ohc=kOUsrx0qr6QQ7kNvwF4jO_L&_nc_oc=AdldFkCF8jVPZYr_cZts5yLjPZwUHZ4XTXcLgmtIjoFeu07IcCp7dcRqy9eyA0uPIzU&_nc_zt=23&_nc_ht=scontent.fmnl33-4.fna&_nc_gid=xt-tEFuYVEXxWePoF_PKKw&oh=00_Aftal5uNePFpj3a_aqx5xpvJIVxy8uhSWtVOcOFOJpxKEQ&oe=69877A97" alt="Dental Care" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="smile" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Dental Care</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Professional dental cleaning and oral health assessments.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-1.fna.fbcdn.net/v/t39.30808-6/625098172_122162755664715821_767439162904150932_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeE88qj9Nn3N8qhPL_aMC5Kq5c-6iYPPaLjlz7qJg89ouHHFcxEf-CtsXimZmqeCSHeZ2a5zFb4qAKD4StVY2Gvg&_nc_ohc=_CQzLCHhUwAQ7kNvwHfzNCy&_nc_oc=Adn4Qy92XSU4jO2pBk1hTc5_l6tq8SdNOu7U4efXFuAl23kS0WsgyqHhsy4iAeBEMZI&_nc_zt=23&_nc_ht=scontent.fmnl33-1.fna&_nc_gid=SKmkhsdmr0Cc41qrTGun6g&oh=00_AftfzDOyrgmW7I4apl_MlEKz69qinbWGEnNZyPJet1wUGA&oe=69877AD7" alt="Surgery" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="scissors" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Surgical Services</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Safe and compassionate surgical procedures in our modern facility.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-3.fna.fbcdn.net/v/t39.30808-6/622455305_122162671466715821_3944366631043510108_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHfEDY90fb6mfmnZnYX5InUTvFoIH4xgqlO8WggfjGCqXBtsFZ_BfL08qk3621oNnL1q7XAumw-RnhhAm8S2UJ_&_nc_ohc=yRBbGguXL7oQ7kNvwFkRbb7&_nc_oc=Adk-ihLUbsgk8VCNROu3g1peLBopUO9CFRhwDjGAOytoEONIk5d5AEjTJyEqulWCX-0&_nc_zt=23&_nc_ht=scontent.fmnl33-3.fna&_nc_gid=Yb0Hho-ewC_ZUsfR0XNghQ&oh=00_AfsMmWVF0jn0kLWO6-NskcypEK_2djJzVsq_DcMsgMSSQw&oe=69877BB8" alt="Grooming" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="droplet" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Grooming</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Professional grooming services to keep your pet looking and feeling great.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+                        <img src="https://scontent.fmnl33-5.fna.fbcdn.net/v/t39.30808-6/625016593_122162672036715821_2683612083266809129_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGRJquJ6SfC7YKBwMLoVrcFBlsir2zGOksGWyKvbMY6S7BE4dpy1MxNxVcXb_XkunvqDZ8HilHHMGF8BjRtxiRK&_nc_ohc=5etiwzUEXKoQ7kNvwEPdoyn&_nc_oc=Admh3rLur5uQ8udTudBoDT1sCXI1tuMBsvSo81zagWnQxOXS_fIdg1BZzkAE2-SAqxA&_nc_zt=23&_nc_ht=scontent.fmnl33-5.fna&_nc_gid=syxgzJW8zM9LMYH2_SvqyA&oh=00_AfsnMELbJwixYSfbJD9wIeE-MfcIHqVEsSNgvIXMp-VMMg&oe=6987A76F" alt="Emergency" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center mb-4">
+                                <i data-feather="alert-circle" class="w-6 h-6 mr-2 text-pink-500"></i>
+                                <h3 class="text-xl font-bold text-gray-800">Emergency Care</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">24/7 emergency services for when your pet needs immediate attention.</p>
+                            <a href="#contact" class="text-pink-500 font-medium flex items-center">
+                                Schedule <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-1/2 mb-8 lg:mb-0 lg:pr-12">
+                        <img src="https://scontent.fmnl33-5.fna.fbcdn.net/v/t39.30808-6/617618694_122162084960715821_3451794114667686340_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFw5QtKIY59z7bt4acmA4WbrcPUnzNgMkCtw9SfM2AyQO6QK5RDfH5aRwepF-nGI-kx9L4IUTQjPNMvB19BF2pI&_nc_ohc=UZrmVWvR9UUQ7kNvwGMX41i&_nc_oc=AdnQKFPGZSy9xlELt2eapcvBupcQgL6ey_dcbD7oUi7kMr9Pbgd3A2mZ7RETwVxILsk&_nc_zt=23&_nc_ht=scontent.fmnl33-5.fna&_nc_gid=fhtDEo_QFyqBEEQcA-fcHw&oh=00_Afv5G1tPWWLpjURXfscQPFQbJqiRmzzRU-fic2_tBA_knw&oe=6987AA1B" alt="Our Clinic" class="rounded-xl shadow-lg w-full">
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl font-bold mb-6 text-gray-800">About Eaph Pet Care</h2>
+                        <p class="text-gray-600 mb-4">Founded in 2010, Eaph Pet Care Services has been providing exceptional veterinary care to pets in our community. Our mission is to deliver compassionate, comprehensive, and personalized care to every patient.</p>
+                        <p class="text-gray-600 mb-6">We believe in treating every pet as if they were our own, with kindness, respect, and the highest standard of medical care.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                                <i data-feather="check-circle" class="w-5 h-5 mr-2 text-pink-500"></i>
+                                <span class="font-medium">Certified Veterinarians</span>
+                            </div>
+                            <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                                <i data-feather="check-circle" class="w-5 h-5 mr-2 text-pink-500"></i>
+                                <span class="font-medium">Modern Equipment</span>
+                            </div>
+                            <div class="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
+                                <i data-feather="check-circle" class="w-5 h-5 mr-2 text-pink-500"></i>
+                                <span class="font-medium">Emergency Services</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Meet Our Team</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Vet 1 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <img src="https://scontent.fmnl33-5.fna.fbcdn.net/v/t39.30808-6/614426988_122160832520715821_6840026259283195765_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGZNgVE7eTXfMgCZY4gAqKNSz54dstPzsZLPnh2y0_OxhnJLZwYf6HPmE9WfdCKlVwc7KnmRQ76Qv08sJfmr5TS&_nc_ohc=hJC_x2R-C6gQ7kNvwFzW-OI&_nc_oc=AdlmnxIDJEVAzMZ1WWd5knxPMxrNssR7rSwUYCj9aqvC0aJLUuIjffYRpWzDY3MKONM&_nc_zt=23&_nc_ht=scontent.fmnl33-5.fna&_nc_gid=eNABpw7NdJ-eXKxZtyEkig&oh=00_Afviu_gMuSduVCNiuTDB7c3n3cq7XUcOzSdboWDBCytBNQ&oe=69879C9B" alt="Dr. Sarah Johnson" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Dr. Sarah Johnson</h3>
+                            <p class="text-pink-500 font-medium mb-4">Head Veterinarian</p>
+                            <p class="text-gray-600 mb-4">With over 15 years of experience, Dr. Johnson specializes in feline medicine and surgery.</p>
+                            <div class="flex space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="linkedin"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="mail"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vet 2 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <img src="https://scontent.fmnl33-1.fna.fbcdn.net/v/t39.30808-6/605074360_122159218178715821_7433163252279037600_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGMWd9RtsDHWQQl3VYZ4SCBCTwCs0kDrAAJPAKzSQOsADabJ6AYoUE-0z0zTY3QgwwCzPItvQcBpM4xDVmjdB1p&_nc_ohc=TIawGaW2G5oQ7kNvwGaIpAh&_nc_oc=AdkdDXj7HKPBJIIaOw2BGmZog5zgch_Os29-qK2vrJRnc7RiGHmNx3y2Uz6-Cs_L-js&_nc_zt=23&_nc_ht=scontent.fmnl33-1.fna&_nc_gid=c18YPBrMN6aspCHG5XhY0Q&oh=00_Afs_2VnStUD5rWhFJ3IFUA8KXZpH9NiUG0XNt3Ikfum0JA&oe=69879D4E" alt="Dr. Michael Chen" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Dr. Michael Chen</h3>
+                            <p class="text-pink-500 font-medium mb-4">Veterinary Surgeon</p>
+                            <p class="text-gray-600 mb-4">Dr. Chen is our board-certified surgeon with expertise in orthopedic procedures.</p>
+                            <div class="flex space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="linkedin"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="mail"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vet 3 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <img src="https://scontent.fmnl33-5.fna.fbcdn.net/v/t39.30808-6/589734706_122156429774715821_1315975811925529063_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGMCQZdUfNxRFgTywI9Q8jPRbz7WGu5-B9FvPtYa7n4H4E19GC7uIDUtcd2OUXvcXJPQ6B8VFtgj1N8hG8pYo0t&_nc_ohc=n-LXSXMxXYgQ7kNvwEIKWnn&_nc_oc=AdmI70R4F0tM1W9m77GqYuYWjgYsH4StMT7-YjQ5Wbcv3YLPAtISz8Qc9fD0yPntfSI&_nc_zt=23&_nc_ht=scontent.fmnl33-5.fna&_nc_gid=qLgwenL80h68z6pO-F5E4g&oh=00_Afvsa30OOEbl5BdXn4Tk1DE7hFpmng8J-Eu3432mAcAtlw&oe=6987A342" alt="Dr. Emily Rodriguez" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-800 mb-1">Dr. Emily Rodriguez</h3>
+                            <p class="text-pink-500 font-medium mb-4">Emergency Veterinarian</p>
+                            <p class="text-gray-600 mb-4">Dr. Rodriguez leads our emergency team with extensive critical care experience.</p>
+                            <div class="flex space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="linkedin"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-pink-500">
+                                    <i data-feather="mail"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-16 bg-pink-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">What Pet Parents Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <img src="http://static.photos/people/200x200/1" alt="Lisa M." class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold text-gray-800">Lisa M.</h4>
+                                <div class="flex text-yellow-400">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"Dr. Johnson saved my cat's life when she had a sudden illness. The entire team was so caring and professional throughout the entire process."</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <img src="http://static.photos/people/200x200/2" alt="Robert T." class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold text-gray-800">Robert T.</h4>
+                                <div class="flex text-yellow-400">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"The emergency service at Eaph is outstanding. When my dog ate something he shouldn't have, they took care of him immediately."</p>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <img src="http://static.photos/people/200x200/3" alt="Sarah K." class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold text-gray-800">Sarah K.</h4>
+                                <div class="flex text-yellow-400">
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                    <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">"We've been coming here for years. The staff remembers our pets by name and always provides the best care possible."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row">
+                    <div class="lg:w-1/2 mb-8 lg:mb-0 lg:pr-12">
+                        <h2 class="text-3xl font-bold mb-6 text-gray-800">Contact Us</h2>
+                        <p class="text-gray-600 mb-6">We'd love to hear from you! Reach out to schedule an appointment or ask any questions about our services.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-feather="map-pin" class="w-5 h-5 mt-1 mr-3 text-pink-500"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Address</h4>
+                                    <p class="text-gray-600">Stall F, Lunick building, Tanza, 4108 Cavite</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="w-5 h-5 mt-1 mr-3 text-pink-500"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Phone</h4>
+                                    <p class="text-gray-600">(123) 456-7890 (Main)</p>
+                                    <p class="text-gray-600">(123) 456-7891 (Emergency)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i data-feather="mail" class="w-5 h-5 mt-1 mr-3 text-pink-500"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">info@eaphpetcare.com</p>
+                                    <p class="text-gray-600">emergency@eaphpetcare.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i data-feather="clock" class="w-5 h-5 mt-1 mr-3 text-pink-500"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Hours</h4>
+                                    <p class="text-gray-600">Monday-Friday: 8:00 AM - 6:00 PM</p>
+                                    <p class="text-gray-600">Saturday: 9:00 AM - 4:00 PM</p>
+                                    <p class="text-gray-600">Sunday: Emergency only</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:w-1/2">
+                        <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                            <h3 class="text-2xl font-bold mb-6 text-gray-800">Book an Appointment</h3>
+                            <form>
+                                <div class="mb-4">
+                                    <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                                    <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="phone" class="block text-gray-700 font-medium mb-2">Phone</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="pet" class="block text-gray-700 font-medium mb-2">Pet's Name & Species</label>
+                                    <input type="text" id="pet" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="service" class="block text-gray-700 font-medium mb-2">Service Needed</label>
+                                    <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                                        <option value="">Select a service</option>
+                                        <option value="wellness">Wellness Exam</option>
+                                        <option value="vaccination">Vaccinations</option>
+                                        <option value="dental">Dental Care</option>
+                                        <option value="surgery">Surgery</option>
+                                        <option value="grooming">Grooming</option>
+                                        <option value="emergency">Emergency Care</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="message" class="block text-gray-700 font-medium mb-2">Additional Information</label>
+                                    <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn-pink text-white px-8 py-3 rounded-full font-bold shadow-lg w-full">
+                                    Submit Request
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map -->
+        <div class="h-96 w-full">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3865.223429668815!2d120.856453410342!3d14.356477686043487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33962b9c65df1edb%3A0xfe90bb9bf6e0e6d9!2sEaph%20Pet%20Care%20Services%20Tanza!5e0!3m2!1sen!2sph!4v1770110908632!5m2!1sen!2sph" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Eaph Pet Care</h3>
+                        <p class="text-gray-400">Providing compassionate veterinary care since 2026.</p>
+                        <div class="flex space-x-4 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-white">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white">
+                                <i data-feather="twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="text-gray-400 hover:text-white">Services</a></li>
+                            <li><a href="#about" class="text-gray-400 hover:text-white">About Us</a></li>
+                            <li><a href="#team" class="text-gray-400 hover:text-white">Our Team</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white">Wellness Exams</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Vaccinations</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Dental Care</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Surgery</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Emergency Care</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Newsletter</h4>
+                        <p class="text-gray-400 mb-4">Subscribe to our newsletter for pet care tips and clinic updates.</p>
+                        <form class="flex">
+                            <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+                            <button type="submit" class="bg-pink-500 text-white px-4 py-2 rounded-r-lg hover:bg-pink-600">
+                                <i data-feather="send"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                    <p>&copy; 2026 Eaph Pet Care Services. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating Action Button -->
+        <div class="fixed bottom-6 right-6">
+            <a href="#contact" class="btn-pink text-white p-4 rounded-full shadow-lg flex items-center justify-center">
+                <i data-feather="message-square" class="w-6 h-6"></i>
+            </a>
+        </div>
+
+        <script>
+            feather.replace();
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        </script>
+    </body>
+    </html>
